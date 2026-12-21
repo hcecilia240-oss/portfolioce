@@ -5,6 +5,7 @@
 
   var hero = $('#hero');
 
+
   // mensaje de contacto
   function mk(t, tx) {
     var e = document.createElement(t);
@@ -36,7 +37,7 @@
     if ($('#wa')) $('#wa').href = 'https://wa.me/5491123157182?text=' + encodeURIComponent(m);
     var mailEl = $('#mail');
     if (mailEl) {
-      var correo = 'tu@email.com';
+      var correo = 'ceciliadesarrolladoraweb@gmail.com';
       var asunto = 'Consulta por una web';
       var movil = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
       if (movil) {
