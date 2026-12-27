@@ -319,3 +319,9 @@ section.alt{background:radial-gradient(40rem 24rem at 95% 0%,rgba(124,92,255,.22
 @keyframes fqIn{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
 @keyframes fqDot{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-.35rem);opacity:1}}
 @media (prefers-reduced-motion:reduce){.fq-msg,.fq-tray button,.fq-dots i{animation:none}}
+/* ===== Servicios en el celular: que nada se corte ===== */
+.builder>*,.b-tabs button,.b-tabs button>*{min-width:0}
+@media (max-width:61.99rem){.builder{grid-template-columns:minmax(0,1fr)}.b-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.b-tabs button{grid-template-columns:minmax(0,1fr);align-content:start;row-gap:.2rem;padding:1rem}.b-tabs button .ic{grid-row:auto;margin-bottom:.5rem}.b-tabs button b{font-size:1.05rem;overflow-wrap:break-word}}
+/* que la página no se mueva para el costado en el celular */
+html{overflow-x:clip}
