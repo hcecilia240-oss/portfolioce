@@ -3,25 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Diseño Web en Monte Grande y toda Argentina | Cecilia B</title>
-<meta name="description" content="Páginas web y tiendas online en Monte Grande, zona sur y toda Argentina. Sitios rápidos y pensados para el celular. Pedí tu presupuesto gratis.">
+<title>Cecilia B · Diseño de páginas web que venden</title>
+<meta name="description" content="Páginas web rápidas, claras y pensadas para que tus clientes te escriban. Webs institucionales, tiendas online, páginas de venta y portafolios.">
 <meta property="og:title" content="Cecilia B · Webs que te traen clientes">
 <meta property="og:description" content="Sitios rápidos y pensados para que tus clientes te escriban. Presupuesto sin costo.">
 <link rel="canonical" href="https://quieromiwebahora.com.ar/">
 <meta property="og:url" content="https://quieromiwebahora.com.ar/">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_AR">
-<meta property="og:image" content="https://quieromiwebahora.com.ar/assets/compartir.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cecilia B. Hago webs que te traen clientes.">
+<meta property="og:image" content="https://quieromiwebahora.com.ar/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="96x96" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/icono-celular.png">
-<meta name="theme-color" content="#0F0A2B">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-90DB538DEF"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -32,145 +26,211 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="progress" id="prog" aria-hidden="true"></div>
-<div class="hero-bg dk" id="hero">
+<div class="hero-bg" id="hero">
 <div class="wrap">
   <header class="top">
-    <a class="logo" href="#hero"><img src="assets/logo.png" alt="Cecilia B" width="480" height="308"></a>
-    <nav aria-label="Principal"><a href="#proyectos">Proyectos</a><a href="#proceso">Proceso</a><a href="#servicios">Servicios</a><a class="btn" href="#agenda">Pedí presupuesto</a></nav>
+    <a class="logo" href="#hero"><img src="assets/logo-oscuro.png" alt="" width="480" height="308" onerror="this.style.display='none'"><span>Cecilia B<small>Diseño web</small></span></a>
+    <nav aria-label="Principal"><a href="#proyectos">Trabajos</a><a href="#proceso">Proceso</a><a href="#servicios">Servicios</a><a href="#llamada">Videollamada</a><a class="btn" href="#agenda">Pedí presupuesto</a></nav>
   </header>
-  <div class="hero">
-    <div>
-      <p class="eyebrow">Desde Argentina, para todo el país y el mundo</p>
-      <h1>Hago webs que <span class="scribble">te traen clientes</span>.</h1>
-      <p class="lead">Sitios rápidos, claros y fáciles de usar, hechos para que la gente te escriba por WhatsApp y te contrate.</p>
-      <p class="rot-line">Una web para <span class="rot" id="rot">tu negocio</span><span class="caret"></span></p>
-      <div class="acts"><a class="btn" href="#agenda">Pedí tu presupuesto gratis</a><a class="btn ghost" href="#problema">Ver cómo trabajo</a></div>
-      <ul class="trust"><li>Consulta y presupuesto sin costo</li><li>Presupuesto cerrado antes de empezar</li><li>Entrega en 3 a 7 días</li></ul>
+  <div class="hero hc">
+    <div class="hc-main">
+      <p class="eyebrow">Hola, soy Cecilia. Diseño webs desde Monte Grande para todo el país</p>
+      <h1><span class="ln"><span class="w" style="--i:0">Hago</span> <span class="w" style="--i:1">webs</span> <span class="w" style="--i:2">que</span></span><span class="ln"><span class="w hi" style="--i:3">te</span> <span class="w hi" style="--i:4">traen</span> <span class="w hi" style="--i:5">clientes.</span></span></h1>
+      <p class="lead">Probalo ahora: elegí tu rubro, escribí el nombre de tu negocio y mirá cómo podría verse tu web.</p>
+      <div class="hc-step"><span class="hc-n">1</span><b>¿Qué negocio tenés?</b></div>
+      <div class="chips hc-chips" id="hc-rubros" role="group" aria-label="Rubro">
+        <button type="button" data-r="gym" aria-pressed="true">Gimnasio</button>
+        <button type="button" data-r="pan" aria-pressed="false">Panadería o café</button>
+        <button type="button" data-r="ropa" aria-pressed="false">Tienda de ropa</button>
+        <button type="button" data-r="fiesta" aria-pressed="false">Salón de fiestas</button>
+        <button type="button" data-r="taller" aria-pressed="false">Taller o servicios</button>
+        <button type="button" data-r="otro" aria-pressed="false">Otro</button>
+      </div>
+      <div class="hc-step"><span class="hc-n">2</span><b>¿Cómo se llama?</b></div>
+      <input type="text" id="hc-nom" maxlength="26" placeholder="Escribí el nombre de tu negocio" aria-label="Nombre de tu negocio" autocomplete="off">
+      <div class="acts hc-acts"><a class="btn" id="hc-wa" href="#agenda">Quiero una web así</a><a class="btn ghost" href="#proyectos">Ver trabajos reales</a></div>
+      <ul class="trust"><li>Consulta y presupuesto sin costo</li><li>Entrega en 3 a 7 días</li></ul>
     </div>
-    <aside class="bw" aria-hidden="true">
-      <div class="bw-win">
-        <div class="bw-bar"><i></i><i></i><i></i><em>tunegocio.com.ar</em></div>
-        <div class="bw-page">
-          <div class="bw-nav a" style="--t:.3s"><span class="lg"></span><span class="lk"></span><span class="lk"></span><span class="lk"></span><span class="bt"></span></div>
-          <div class="bw-hero">
-            <div class="bw-txt">
-              <p class="bw-h a" style="--t:1s">Tu negocio,<br><b>online.</b></p>
-              <div class="bw-ln a" style="--t:1.4s"></div>
-              <div class="bw-ln s a" style="--t:1.6s"></div>
-              <div class="bw-cta a" style="--t:2.4s">Escribinos</div>
+    <div class="hc-demo" aria-label="Ejemplo de cómo se vería tu web y cómo te encuentran">
+      <div class="hc-tog" role="group" aria-label="Con web o sin web">
+        <button type="button" id="hc-t0" aria-pressed="false">Sin web</button>
+        <button type="button" id="hc-t1" aria-pressed="true">Con web</button>
+      </div>
+      <div class="hc-stage">
+      <div class="hc-win" id="hc-win">
+        <div class="hc-bar"><i></i><i></i><i></i><em id="hc-url">tunegocio.com.ar</em></div>
+        <div class="hc-site">
+          <div class="hc-nav"><strong id="hc-name">Tu negocio</strong><span><u>Inicio</u><u id="hc-l2">Servicios</u><u>Contacto</u></span></div>
+          <div class="hc-hero">
+            <div>
+              <h2 id="hc-h">Entrená hoy.</h2>
+              <p id="hc-p">Texto de ejemplo.</p>
+              <span class="hc-btn" id="hc-b">Probá una clase</span>
             </div>
-            <div class="bw-img a" style="--t:1.8s"></div>
+            <div class="hc-art" aria-hidden="true"><i></i><i></i><i></i></div>
           </div>
-          <div class="bw-cards">
-            <div class="bw-card a" style="--t:2.9s"></div>
-            <div class="bw-card a" style="--t:3.2s"></div>
-            <div class="bw-card a" style="--t:3.5s"></div>
+          <div class="hc-cards"><span id="hc-c1"></span><span id="hc-c2"></span><span id="hc-c3"></span></div>
+        </div>
+      </div>
+      <div class="ph" id="ph" data-web="1" aria-hidden="true">
+        <div class="ph-notch"></div>
+        <div class="ph-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span id="ph-q">gimnasio cerca</span></div>
+        <div class="ph-map">
+          <svg viewBox="0 0 200 170" preserveAspectRatio="xMidYMid slice">
+            <rect width="200" height="170" fill="#EDEBE4"/>
+            <path d="M0 120 C40 100 70 140 120 125 S180 130 200 110 V170 H0Z" fill="#BFDDF2"/>
+            <rect x="120" y="14" width="60" height="38" rx="8" fill="#CFE6C4"/>
+            <path d="M-10 60 L210 40 M60 -10 L90 180 M150 -10 L130 180 M-10 100 L210 90" stroke="#fff" stroke-width="7" fill="none"/>
+            <path d="M-10 60 L210 40 M60 -10 L90 180" stroke="#F6D88B" stroke-width="2" fill="none" opacity=".7"/>
+          </svg>
+          <span class="pin pin-o" style="left:22%;top:20%"></span>
+          <span class="pin pin-o" style="left:74%;top:60%"></span>
+          <span class="pin pin-o" style="left:30%;top:66%"></span>
+          <span class="pin pin-me" id="ph-pin" style="left:52%;top:38%"><b id="ph-pname">Tu negocio</b></span>
+        </div>
+        <div class="ph-sheet">
+          <div class="ph-web">
+            <strong id="ph-sn">Tu negocio</strong>
+            <small>Abierto ahora · A 3 min</small>
+            <div class="ph-photos"><i></i><i></i><i></i></div>
+            <div class="ph-btns"><span class="ph-wa">WhatsApp</span><span>Ver web</span></div>
+          </div>
+          <div class="ph-noweb">
+            <strong>Otro negocio de la zona</strong>
+            <small>Con fotos, horarios y botón para escribir</small>
+            <div class="ph-photos g"><i></i><i></i><i></i></div>
+            <p>Tu negocio no aparece. El cliente elige a otro.</p>
           </div>
         </div>
       </div>
-      <div class="bw-chip c1 a" style="--t:.6s">Diseño</div>
-      <div class="bw-chip c2 a" style="--t:2.2s">Programación</div>
-      <div class="bw-chip c3 ok a" style="--t:4.2s">Publicada</div>
-    </aside>
+      </div>
+      <p class="hc-note" id="hc-note">Es un ejemplo para que lo imagines. Tu web se arma con tus fotos, tus textos y tus colores.</p>
+    </div>
   </div>
 </div>
 </div>
+<div class="marquee" aria-hidden="true"><div class="mq-track"><span>Webs institucionales</span><span>Tiendas online</span><span>Landing pages</span><span>Portafolios</span><span>Webs institucionales</span><span>Tiendas online</span><span>Landing pages</span><span>Portafolios</span><span>Webs institucionales</span><span>Tiendas online</span><span>Landing pages</span><span>Portafolios</span><span>Webs institucionales</span><span>Tiendas online</span><span>Landing pages</span><span>Portafolios</span></div></div>
 
-<div class="marquee" aria-hidden="true"><div class="mq-track"><span>Webs que venden</span><i>✦</i><span>Tiendas online</span><i>✦</i><span>Landing pages</span><i>✦</i><span>Webs institucionales</span><i>✦</i><span>Portafolios</span><i>✦</i><span>Hechas a tu medida</span><i>✦</i><span>Webs que venden</span><i>✦</i><span>Tiendas online</span><i>✦</i><span>Landing pages</span><i>✦</i><span>Webs institucionales</span><i>✦</i><span>Portafolios</span><i>✦</i><span>Hechas a tu medida</span><i>✦</i></div></div>
 <main>
-  <section id="problema" class="lt"><div class="wrap">
+  <section id="proyectos"><div class="wrap">
+    <p class="eyebrow">Trabajos recientes</p>
+    <h2>Webs <span class="hl">reales</span>, de negocios reales.</h2>
+  </div>
+    <article class="work" data-bg="#0B3F7A" data-ink="#FFFFFF">
+      <div class="work-pin">
+        <div class="w-info">
+          <p class="w-num w-in">01 <span>/ 03</span></p>
+          <h3 class="w-in">Hábitat Confortable</h3>
+          <p class="w-kind w-in">Fábrica de aberturas de aluminio y PVC</p>
+          <div class="pj-tags w-in"><span>Sitio institucional</span><span>Optimizada para Google</span><span>Con blog</span></div>
+          <p class="w-desc w-in">Una web para que sus clientes la encuentren cuando buscan aberturas en Canning y la zona. Cada servicio tiene su propia página y hay artículos que ayudan a elegir entre aluminio y PVC.</p>
+          <a class="btn w-in" href="https://habitatconfortable.com.ar" target="_blank" rel="noopener">Ver sitio →</a>
+        </div>
+        <div class="w-stage w-in">
+          <a class="pj-shot" href="https://habitatconfortable.com.ar" target="_blank" rel="noopener" aria-label="Ver el sitio de Hábitat Confortable">
+            <span class="pj-bar"><i></i><i></i><i></i><em>habitatconfortable.com.ar</em></span>
+            <span class="pj-view" data-w="1280">
+              <b class="pj-name">Hábitat Confortable</b>
+              <iframe src="https://habitatconfortable.com.ar" title="Vista previa de Hábitat Confortable en computadora" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+              <span class="pj-go">Ver sitio →</span>
+            </span>
+          </a>
+          <span class="pj-phone" data-w="390" aria-hidden="true">
+            <iframe src="https://habitatconfortable.com.ar" title="Vista previa de Hábitat Confortable en celular" loading="lazy" tabindex="-1"></iframe>
+          </span>
+        </div>
+        <span class="w-bar" aria-hidden="true"><i></i></span>
+      </div>
+    </article>
+    <article class="work" data-bg="#C92F6E" data-ink="#FFFFFF">
+      <div class="work-pin">
+        <div class="w-info">
+          <p class="w-num w-in">02 <span>/ 03</span></p>
+          <h3 class="w-in">Cotifest</h3>
+          <p class="w-kind w-in">Cotillón y globos con helio</p>
+          <div class="pj-tags w-in"><span>Tienda online</span><span>Carrito de compras</span><span>Pedido por WhatsApp</span></div>
+          <p class="w-desc w-in">Una tienda donde los clientes ven los productos con foto y descripción, arman su pedido en el carrito y lo envían directo por WhatsApp. Incluye horarios, ubicación y retiro en el local.</p>
+          <a class="btn w-in" href="https://cotifest.com.ar" target="_blank" rel="noopener">Ver sitio →</a>
+        </div>
+        <div class="w-stage w-in">
+          <a class="pj-shot" href="https://cotifest.com.ar" target="_blank" rel="noopener" aria-label="Ver el sitio de Cotifest">
+            <span class="pj-bar"><i></i><i></i><i></i><em>cotifest.com.ar</em></span>
+            <span class="pj-view" data-w="1280">
+              <b class="pj-name">Cotifest</b>
+              <iframe src="https://cotifest.com.ar" title="Vista previa de Cotifest en computadora" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+              <span class="pj-go">Ver sitio →</span>
+            </span>
+          </a>
+          <span class="pj-phone" data-w="390" aria-hidden="true">
+            <iframe src="https://cotifest.com.ar" title="Vista previa de Cotifest en celular" loading="lazy" tabindex="-1"></iframe>
+          </span>
+        </div>
+        <span class="w-bar" aria-hidden="true"><i></i></span>
+      </div>
+    </article>
+    <article class="work" data-bg="#C9A77C" data-ink="#2B1A0F">
+      <div class="work-pin">
+        <div class="w-info">
+          <p class="w-num w-in">03 <span>/ 03</span></p>
+          <h3 class="w-in">Espacio Julieta Guevara</h3>
+          <p class="w-kind w-in">Escuela de música y shows en vivo</p>
+          <div class="pj-tags w-in"><span>Escuela de música</span><span>Inscripción online</span><span>Shows</span></div>
+          <p class="w-desc w-in">Una web para que las familias conozcan las clases de cada instrumento, se inscriban y consulten por WhatsApp. Tiene un apartado para contratar shows en vivo y karaoke para eventos.</p>
+          <a class="btn w-in" href="https://espaciojulietaguevara.com.ar" target="_blank" rel="noopener">Ver sitio →</a>
+        </div>
+        <div class="w-stage w-in">
+          <a class="pj-shot" href="https://espaciojulietaguevara.com.ar" target="_blank" rel="noopener" aria-label="Ver el sitio de Espacio Julieta Guevara">
+            <span class="pj-bar"><i></i><i></i><i></i><em>espaciojulietaguevara.com.ar</em></span>
+            <span class="pj-view" data-w="1280">
+              <b class="pj-name">Espacio Julieta Guevara</b>
+              <iframe src="https://espaciojulietaguevara.com.ar" title="Vista previa de Espacio Julieta Guevara en computadora" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+              <span class="pj-go">Ver sitio →</span>
+            </span>
+          </a>
+          <span class="pj-phone" data-w="390" aria-hidden="true">
+            <iframe src="https://espaciojulietaguevara.com.ar" title="Vista previa de Espacio Julieta Guevara en celular" loading="lazy" tabindex="-1"></iframe>
+          </span>
+        </div>
+        <span class="w-bar" aria-hidden="true"><i></i></span>
+      </div>
+    </article>
+  </section>
+
+  <section id="problema" class="th-orange"><div class="wrap">
     <p class="eyebrow">El problema</p>
     <h2>Una web lenta o confusa <span class="hl">te cuesta clientes</span> todos los días.</h2>
     <div class="pains">
       <div class="pain" tabindex="0"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></i><b>Se ve mal en el celular</b><p>La mayoría te busca desde el teléfono. Si tiene que hacer zoom para leer, se va.</p><p class="fix">Lo resuelvo: diseño pensado primero para el celular, con letras y botones fáciles de tocar.</p></div>
       <div class="pain" tabindex="0"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></i><b>Tarda en cargar</b><p>Cada segundo de espera es una consulta que se pierde antes de empezar.</p><p class="fix">Lo resuelvo: imágenes optimizadas y código liviano para que cargue rápido.</p></div>
-      <div class="pain" tabindex="0"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/><path d="m13 8 4 4-4 4"/></svg></i><b>No dice qué hacer</b><p>Sin un camino claro para contactarte, el interés se enfría.</p><p class="fix">Lo resuelvo: un camino claro hacia WhatsApp o el mail en cada sección.</p></div>
+      <div class="pain" tabindex="0"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/><path d="m13 8 4 4-4 4"/></svg></i><b>No dice qué hacer</b><p>Sin un camino claro para contactarte, el interés se enfría.</p><p class="fix">Lo resuelvo: un camino claro hacia WhatsApp o la agenda en cada sección.</p></div>
     </div>
   </div></section>
 
-  <section id="proyectos"><div class="wrap">
-    <p class="eyebrow">Trabajos recientes</p>
-  <h2>Webs <span class="hl">reales</span>, de negocios reales.</h2>
-  <div class="svc">
-    <div class="sv pj">
-      <div class="pj-stage" style="--g:linear-gradient(135deg,#1F6FEB,#0E9F6E)">
-        <a class="pj-shot" href="https://habitatconfortable.com.ar" target="_blank" rel="noopener" aria-label="Ver el sitio de Hábitat Confortable">
-          <span class="pj-bar"><i></i><i></i><i></i><em>habitatconfortable.com.ar</em></span>
-          <span class="pj-view">
-            <b class="pj-name">Hábitat Confortable</b>
-            <iframe src="https://habitatconfortable.com.ar" title="Vista previa de Hábitat Confortable en computadora" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
-            <span class="pj-go">Ver sitio →</span>
-          </span>
-        </a>
-        <span class="pj-phone" data-w="390" aria-hidden="true">
-          <iframe src="https://habitatconfortable.com.ar" title="Vista previa de Hábitat Confortable en celular" loading="lazy" tabindex="-1"></iframe>
-        </span>
-      </div>
-      <div class="pj-info">
-      <div class="pj-tags"><span>Sitio institucional</span><span>Optimizada para Google</span><span>Con blog y página por servicio</span></div>
-      <h3>Fábrica de aberturas de aluminio y PVC</h3>
-      <p>Una web para que sus clientes la encuentren cuando buscan aberturas en Canning y la zona. Cada servicio tiene su propia página y hay artículos que ayudan a elegir entre aluminio y PVC.</p>
-      <a class="btn" href="https://habitatconfortable.com.ar" target="_blank" rel="noopener">Ver sitio →</a>
-      </div>
-    </div>
-    <div class="sv pj">
-      <div class="pj-stage" style="--g:linear-gradient(135deg,#2EC4B6,#FF5FA2)">
-        <a class="pj-shot" href="https://cotifest.com.ar" target="_blank" rel="noopener" aria-label="Ver el sitio de Cotifest">
-          <span class="pj-bar"><i></i><i></i><i></i><em>cotifest.com.ar</em></span>
-          <span class="pj-view">
-            <b class="pj-name">Cotifest</b>
-            <iframe src="https://cotifest.com.ar" title="Vista previa de Cotifest en computadora" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
-            <span class="pj-go">Ver sitio →</span>
-          </span>
-        </a>
-        <span class="pj-phone" data-w="390" aria-hidden="true">
-          <iframe src="https://cotifest.com.ar" title="Vista previa de Cotifest en celular" loading="lazy" tabindex="-1"></iframe>
-        </span>
-      </div>
-      <div class="pj-info">
-      <div class="pj-tags"><span>Tienda online</span><span>Carrito de compras</span><span>Pedido por WhatsApp</span></div>
-      <h3>Cotillón y globos con helio</h3>
-      <p>Una tienda donde los clientes ven los productos con foto y descripción, arman su pedido en el carrito y lo envían directo por WhatsApp. Incluye horarios, ubicación y retiro en el local.</p>
-      <a class="btn" href="https://cotifest.com.ar" target="_blank" rel="noopener">Ver sitio →</a>
-      </div>
-    </div>
-    <div class="sv pj">
-      <div class="pj-stage" style="--g:linear-gradient(135deg,#C9A77C,#8A5A3B)">
-        <a class="pj-shot" href="https://espaciojulietaguevara.com.ar" target="_blank" rel="noopener" aria-label="Ver el sitio de Espacio Julieta Guevara">
-          <span class="pj-bar"><i></i><i></i><i></i><em>espaciojulietaguevara.com.ar</em></span>
-          <span class="pj-view">
-            <b class="pj-name">Espacio Julieta Guevara</b>
-            <iframe src="https://espaciojulietaguevara.com.ar" title="Vista previa de Espacio Julieta Guevara en computadora" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
-            <span class="pj-go">Ver sitio →</span>
-          </span>
-        </a>
-        <span class="pj-phone" data-w="390" aria-hidden="true">
-          <iframe src="https://espaciojulietaguevara.com.ar" title="Vista previa de Espacio Julieta Guevara en celular" loading="lazy" tabindex="-1"></iframe>
-        </span>
-      </div>
-      <div class="pj-info">
-      <div class="pj-tags"><span>Escuela de música</span><span>Inscripción online</span><span>Shows y contrataciones</span></div>
-      <h3>Escuela de música y shows en vivo</h3>
-      <p>Una web para que las familias conozcan las clases de cada instrumento, se inscriban y consulten por WhatsApp. Tiene un apartado para contratar shows en vivo y karaoke para eventos.</p>
-      <a class="btn" href="https://espaciojulietaguevara.com.ar" target="_blank" rel="noopener">Ver sitio →</a>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-  <section id="proceso" class="lt"><div class="wrap">
-    <p class="eyebrow">Cómo trabajo</p>
+  <section id="proceso" class="th-cream"><div class="wrap">
+    <p class="eyebrow">Cómo trabajamos</p>
     <h2>Simple, claro y <span class="hl">sin sorpresas</span>.</h2>
-    <ol class="steps">
-      <li><h3>Charla inicial</h3><p>Me contás qué vendés y a quién. Sin tecnicismos.</p></li>
-      <li><h3>Propuesta</h3><p>Estructura, plazos y precio cerrado antes de empezar.</p></li>
-      <li><h3>Desarrollo</h3><p>Te paso un link de prueba para que veas los avances (ahí se abona el primer 50%) y pedís cambios. Tu web queda lista en 3 a 7 días aproximadamente, desde que me pasás la información.</p></li>
-      <li><h3>Entrega y mantenimiento</h3><p>Publico el sitio y, si querés, me encargo de mantenerlo con un plan mensual: subo imágenes, productos y stock, y hago los cambios que necesites.</p></li>
-    </ol>
+    <p class="lead">Tocá cada paso y mirá qué hago yo y qué te toca a vos. Tu web queda lista en 3 a 7 días aproximadamente.</p>
+    <div class="pr" id="pr">
+      <div class="pr-track" role="tablist" aria-label="Pasos para tener tu web">
+        <span class="pr-line" aria-hidden="true"><i id="pr-fill"></i></span>
+        <button type="button" class="pr-n" role="tab" aria-selected="true" aria-controls="pr-panel" data-i="0"><b>1</b><span>Charla inicial</span></button>
+        <button type="button" class="pr-n" role="tab" aria-selected="false" aria-controls="pr-panel" data-i="1"><b>2</b><span>Propuesta</span></button>
+        <button type="button" class="pr-n" role="tab" aria-selected="false" aria-controls="pr-panel" data-i="2"><b>3</b><span>Desarrollo</span></button>
+        <button type="button" class="pr-n" role="tab" aria-selected="false" aria-controls="pr-panel" data-i="3"><b>4</b><span>Entrega y mantenimiento</span></button>
+      </div>
+      <div class="pr-panel" id="pr-panel" role="tabpanel" aria-live="polite">
+        <div class="pr-head"><h3 id="pr-t"></h3><span class="pr-when" id="pr-w"></span></div>
+        <div class="pr-cols">
+          <div class="pr-col"><b>Yo hago</b><p id="pr-yo"></p></div>
+          <div class="pr-col"><b>Vos hacés</b><p id="pr-vos"></p></div>
+        </div>
+        <p class="pr-tip" id="pr-tip"></p>
+        <div class="pr-nav"><button type="button" class="btn ghost" id="pr-prev">Anterior</button><button type="button" class="btn" id="pr-next">Siguiente paso</button></div>
+      </div>
+    </div>
   </div></section>
 
-<section id="servicios" class="alt"><div class="wrap">
+<section id="servicios" class="th-navy"><div class="wrap">
     <p class="eyebrow">Qué hago</p>
     <h2>Armá tu web <span class="hl">a tu medida</span>.</h2>
     <p class="lead">Elegí qué tipo de web necesitás y qué querés que tenga. Lo que marques llega listo a tu consulta.</p>
@@ -182,20 +242,27 @@
         <button type="button" role="tab" aria-selected="false" data-k="porta"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></i><b>Portafolio o web personal</b><span>Mostrá tu trabajo y tu marca</span></button>
       </div>
       <div class="b-panel">
-        <h3 id="b-title"></h3>
-        <p id="b-desc"></p>
-        <p class="b-price"><b id="b-price"></b><span>Cada web tiene su propio presupuesto, según lo que necesites. Me contás tu idea y te paso un presupuesto cerrado.</span></p>
-        <p class="b-label">Incluye</p>
-        <ul class="b-inc" id="b-inc"></ul>
-        <p class="b-label">Sumá lo que necesites</p>
-        <div class="b-ext" id="b-ext"></div>
-        <a class="btn" id="b-cta" href="#agenda">Pedir esta web</a>
+        <p class="b-kicker">Tu web</p>
+        <h3 id="b-title">Landing page</h3>
+        <p id="b-desc" class="b-desc">Una página enfocada en una propuesta, pensada para generar consultas. Ideal para promocionar un servicio, un producto o una campaña.</p>
+        <p class="b-price"><b id="b-price">A convenir</b><span>Cada web tiene su propio presupuesto, según lo que necesites. Me contás tu idea y te paso un presupuesto cerrado.</span></p>
+        <div class="b-cols">
+          <div>
+            <p class="b-label">Incluye</p>
+            <ul class="b-inc" id="b-inc"><li>Diseño personalizado y profesional</li><li>Estructura pensada para que te escriban</li><li>Botón de WhatsApp y formulario de contacto</li><li>Se ve bien en celulares, tablets y computadoras</li><li>Preparada para que te encuentren en Google</li><li>Dominio y hosting incluidos</li></ul>
+          </div>
+          <div>
+            <p class="b-label">Sumá lo que necesites</p>
+            <div class="b-ext" id="b-ext"><button type="button" aria-pressed="false">Galería de fotos</button><button type="button" aria-pressed="false">Reseñas de clientes</button><button type="button" aria-pressed="false">Preguntas frecuentes</button><button type="button" aria-pressed="false">Mapa de ubicación</button><button type="button" aria-pressed="false">Medición de visitas con Google Analytics</button></div>
+          </div>
+        </div>
+        <details class="b-dep"><summary>¿De qué depende el presupuesto?</summary><p>De cuántas secciones lleva tu web, si vendés online y si ya tenés logo, fotos y textos o los armo yo. Me contás tu idea y en el día te paso un presupuesto cerrado. La consulta no se cobra y no tenés ningún compromiso.</p></details>
+        <div class="b-sum"><p id="b-sum" aria-live="polite">Landing page</p><a class="btn" id="b-cta" href="#agenda">Pedir esta web</a></div>
       </div>
     </div>
-    <p class="b-other">¿Querés vender por internet? <a href="tiendas-online.html">Mirá cómo hago las tiendas online →</a></p>
-    <p class="b-other" style="margin-top:.4rem">¿Tu idea es otra? <a href="#agenda" data-t="Otra idea">Contámela →</a></p>
+    <p class="b-other">¿Tu idea es otra? <a href="#agenda" data-t="Otra idea">Contámela →</a></p>
 </div></section>
-<section id="quiz" class="lt"><div class="wrap">
+<section id="quiz" class="th-mustard"><div class="wrap">
   <p class="eyebrow">¿No sabés por dónde empezar?</p>
   <h2>Respondé 3 preguntas y te digo <span class="hl">qué web necesitás</span>.</h2>
   <div class="quiz">
@@ -204,7 +271,7 @@
   </div>
 </div></section>
 
-  <section id="incluye" class="alt"><div class="wrap">
+  <section id="incluye"><div class="wrap">
     <p class="eyebrow">Sin riesgo</p>
     <h2>Qué incluye y <span class="hl">qué podés sumar</span>.</h2>
     <ul class="incl">
@@ -223,7 +290,7 @@
     <div class="faq">
       <details><summary>¿Para qué necesito una web?</summary><p>Hoy casi todos buscan en internet antes de comprar o contratar. Si no tenés web, esa persona se va con alguien que sí la tiene. Con una web te encuentran, ven qué hacés y te escriben por WhatsApp en un toque, aunque estés ocupado o con el local cerrado.</p></details>
       <details><summary>¿Cuánto cuesta?</summary><p>Cada web tiene su propio presupuesto, porque depende de lo que necesites: cuántas secciones lleva, si vendés online, si ya tenés logo y textos, entre otras cosas. Me contás tu idea, charlamos y te paso un presupuesto cerrado antes de empezar. La consulta no tiene costo. El precio incluye el dominio y el hosting, y se renuevan todos los años si contratás el mantenimiento mensual.</p></details>
-      <details><summary>¿Cuánto tarda mi web?</summary><p>Entre 3 y 7 días aproximadamente, desde que me pasás la información, según el tipo de web y lo que necesites. Antes de empezar te confirmo el plazo en la propuesta, y si algo lo afecta, te aviso en el momento, no al final.</p></details>
+      <details><summary>¿Cuánto tarda mi web?</summary><p>Entre 3 y 7 días aproximadamente, según el tipo de web y lo que necesites. Antes de empezar te confirmo el plazo en la propuesta, y si algo lo afecta, te aviso en el momento, no al final.</p></details>
       <details><summary>¿Cómo se paga?</summary><p>Se paga en dos partes iguales: el 50% cuando te mando el primer link de prueba para que veas cómo va quedando, y el otro 50% cuando la web está terminada. Todo queda escrito en el presupuesto, así sabés cuánto y cuándo.</p></details>
       <details><summary>¿Qué necesito para empezar?</summary><p>Si ya tenés tu logo, tus fotos y tus textos, los uso. Si no los tenés, no te preocupes: yo los armo. Lo definimos al principio, así no queda nada para último momento.</p></details>
       <details><summary>¿El dominio y el hosting son míos?</summary><p>El dominio siempre queda a tu nombre. Si ya tenés uno, lo seguimos usando, y si no, te ayudo a registrarlo. El dominio y el hosting están incluidos en el precio de tu web, y si contratás el mantenimiento mensual, yo me ocupo de renovarlos todos los años sin costo extra.</p></details>
@@ -231,12 +298,43 @@
       <details><summary>¿Cuántos cambios puedo pedir?</summary><p>Mientras armo tu web podés pedir los cambios que necesites, y ves los avances en un link de prueba. Con la web publicada, los cambios, las fotos nuevas y, si tenés tienda online, la carga de productos y stock, se hacen con el plan de mantenimiento mensual.</p></details>
       <details><summary>¿Y si ya tengo una web?</summary><p>Podemos renovarla o mejorarla. Me mostrás la web que tenés, vemos qué funciona y qué no, y te paso un presupuesto para dejarla como querés.</p></details>
     </div>
+    <aside class="side">
+      <h3>¿No encontrás tu pregunta?</h3>
+      <p>Escribime y te respondo. La consulta no tiene costo.</p>
+      <a class="btn" href="https://wa.me/5491123157182?text=Hola%2C%20tengo%20una%20consulta%20sobre%20una%20web." target="_blank" rel="noopener">Escribime por WhatsApp</a>
+      <p class="side-note">Lunes a sábados de 8 a 18hs.</p>
+    </aside>
+  </div></section>
+
+  <section id="llamada" class="th-mint"><div class="wrap">
+    <div class="vc-intro">
+      <p class="eyebrow">Videollamada</p>
+      <h2>Charlemos cara a cara, <span class="hl">sin compromiso</span>.</h2>
+      <p class="lead">Elegí el día y el horario que te quede cómodo. Hacemos una videollamada de 30 minutos por Google Meet para conocer tu idea.</p>
+      <ul class="vc-list">
+        <li>Sin costo y sin compromiso</li>
+        <li>Lunes a sábados, de 8 a 20 hs (hora de Argentina)</li>
+        <li>Te confirmo por WhatsApp y te mando el link de Meet</li>
+      </ul>
+    </div>
+    <div class="vc-card" id="vc">
+      <p class="vc-label"><span>1</span>Elegí el día</p>
+      <div class="vc-days" id="vc-days" role="group" aria-label="Días disponibles"></div>
+      <p class="vc-label"><span>2</span>Elegí el horario</p>
+      <div class="vc-slots" id="vc-slots" role="group" aria-label="Horarios disponibles"></div>
+      <p class="vc-label"><span>3</span>Tu nombre</p>
+      <input type="text" id="vc-nom" maxlength="30" placeholder="Escribí tu nombre" aria-label="Tu nombre" autocomplete="given-name">
+      <p class="vc-sum" id="vc-sum" aria-live="polite">Elegí un día y un horario.</p>
+      <div class="acts"><a class="btn" id="vc-wa" href="#llamada" aria-disabled="true">Pedir esta videollamada</a><a class="btn ghost" id="vc-cal" href="#" hidden>Agendar en mi calendario</a></div>
+      <p class="vc-note">Se envía por WhatsApp. Si ese horario ya está ocupado, te propongo otro.</p>
+    </div>
   </div></section>
 
   <section id="agenda" class="dk"><div class="wrap">
     <p class="eyebrow">Primer paso</p>
     <h2>Contame <span class="hl">tu idea</span>.</h2>
     <p class="lead">Escribime por WhatsApp o por mail y te respondo con un presupuesto cerrado. Sin compromiso.</p>
+    <div class="ag-form">
     <fieldset><legend>¿Qué necesitás? (podés elegir más de uno)</legend>
       <div class="chips" id="tipo"><button type="button" aria-pressed="false">Institucional o corporativa</button><button type="button" aria-pressed="false">Tienda online</button><button type="button" aria-pressed="false">Landing page</button><button type="button" aria-pressed="false">Portafolio o web personal</button><button type="button" aria-pressed="false">Otra idea</button></div></fieldset>
     <fieldset><legend>Tu nombre</legend><input type="text" id="nom" maxlength="30" aria-label="Tu nombre"></fieldset>
@@ -244,19 +342,35 @@
     <p class="preview" id="msg" aria-live="polite"></p>
     <div class="acts"><a class="btn" id="wa" href="#">Enviar por WhatsApp</a><a class="btn ghost" id="mail" href="#">Enviar por mail</a></div>
     <p class="cal-note" style="margin-top:1.2rem">Te respondo de lunes a sábados de 8 a 18hs.</p>
+    </div>
+    <aside class="side">
+      <h3>Escribime directo</h3>
+      <ul class="side-list">
+        <li><b>WhatsApp</b><a href="https://wa.me/5491123157182" target="_blank" rel="noopener">+54 9 11 2315-7182</a></li>
+        <li><b>Mail</b><a href="mailto:ceciliadesarrolladoraweb@gmail.com">ceciliadesarrolladoraweb@gmail.com</a></li>
+        <li><b>Horario</b><span>Lunes a sábados de 8 a 18hs</span></li>
+        <li><b>Zona</b><span>Monte Grande, Buenos Aires. Trabajo con todo el país.</span></li>
+      </ul>
+      <p class="side-note">Consulta y presupuesto sin costo.</p>
+    </aside>
   </div></section>
 </main>
-<footer class="end" style="padding-bottom:6.5rem">
+<footer class="end">
   <div class="wrap">
     <p class="end-big">Hablemos.</p>
     <p class="end-sub">Contame tu idea y la convertimos en una web que te traiga clientes.</p>
     <a class="btn" href="#agenda">Escribime ahora</a>
     <img class="end-logo" src="assets/logo.png" alt="" width="480" height="308">
-    <p class="end-c">© 2026 Cecilia B · Diseño y programación web · Monte Grande, Buenos Aires, Argentina<br><a href="tiendas-online.html">Tiendas online</a> · <a href="privacidad.html">Privacidad</a></p>
+    <p class="end-c">© 2026 Cecilia B · Diseño y programación web · Monte Grande, Buenos Aires, Argentina</p>
   </div>
 </footer>
 <a class="fab" id="fab" href="https://wa.me/5491123157182?text=Hola%2C%20quiero%20charlar%20sobre%20mi%20proyecto." target="_blank" rel="noopener" aria-label="Charlemos de tu proyecto por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.3-.15-1.263-.465-2.403-1.485-.888-.795-1.484-1.77-1.66-2.07-.174-.3-.019-.465.13-.615.136-.135.301-.345.451-.52.146-.181.194-.301.297-.497.1-.21.05-.375-.025-.524-.075-.15-.672-1.62-.922-2.206-.24-.584-.487-.51-.672-.51-.172-.015-.371-.015-.571-.015-.2 0-.523.074-.797.359-.273.3-1.045 1.02-1.045 2.475s1.07 2.865 1.219 3.075c.149.18 2.095 3.195 5.076 4.483.709.3 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.696.248-1.289.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Charlemos de tu proyecto</span></a>
 
 <script src="script.js"></script>
+<script src="movimiento.js"></script>
+<script src="portada.js"></script>
+<script src="proceso.js"></script>
+<script src="armador.js"></script>
+<script src="videollamada.js"></script>
 </body>
 </html>
